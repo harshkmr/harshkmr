@@ -43,17 +43,17 @@ I am an **AI Systems & Backend Engineer** passionate about bridging the gap betw
 
 ```text
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│ ⚡ Naive Bayes PHP CLI Engine (naive-bayes-php-cli)                          │
-│ High-performance ticket classification engine migrated from Java to PHP CLI│
+│ ⚡ Naive Bayes PHP CLI Engine (naive-bayes-php-cli)                         │
+│ High-performance ticket classification engine migrated from Java to PHP CLI │
 │ with SQLite PDO, Softmax calibration & JUnit 5 testing harness.             │
 └─────────────────────────────────────────────────────────────────────────────┘
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │ 🛡️ Hardened MLflow Experiment Tracking System                               │
-│ Resilient MLOps tracking server architecture with automated artifact         │
-│ validation, git rebase recovery, and full Pytest coverage.                   │
+│ Resilient MLOps tracking server architecture with automated artifact        │
+│ validation, git rebase recovery, and full Pytest coverage.                  │
 └─────────────────────────────────────────────────────────────────────────────┘
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│ 🔍 SQLite Media Attestation & Reconciliation Engine                          │
-│ Data integrity verification system reconciling database attestations         │
+│ 🔍 SQLite Media Attestation & Reconciliation Engine                         │
+│ Data integrity verification system reconciling database attestations        │
 │ directly against Git history and cryptographic hashes.                      │
 └─────────────────────────────────────────────────────────────────────────────┘

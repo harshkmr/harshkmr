@@ -2,12 +2,12 @@
 
 # ⚡ Harsh Kumar
 
-### **AI Systems & Backend Engineer**
-*Building High-Throughput ML Inference Engines • Resilient MLOps Pipelines • High-Performance Database Systems*
+### **AI & Machine Learning Systems Engineer**
+*Building High-Throughput ML Inference Engines • Resilient MLOps Pipelines • Scalable Software Systems*
 
 [![GitHub Followers](https://img.shields.io/github/followers/harshkmr?style=social)](https://github.com/harshkmr)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-harshkumar101-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshkumar101/)
-[![Email](https://img.shields.io/badge/Email-kumarharsh750%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:kumatharsh750@gmail.com)
+[![Email](https://img.shields.io/badge/Email-kumatharsh750%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:kumatharsh750@gmail.com)
 
 ---
 
@@ -15,12 +15,12 @@
 
 ## 🚀 About Me
 
-I am an **AI Systems & Backend Engineer** passionate about bridging the gap between machine learning research and high-performance production engineering. 
+I am an **AI & Machine Learning Systems Engineer** passionate about bridging the gap between ML research models and production-grade software engineering. 
 
-- 🧠 **ML & Inference Systems**: Specialized in designing sub-millisecond classification engines, Softmax probability calibration, and migrating complex ML workloads.
-- ⚙️ **MLOps & Infrastructure**: Experienced in hardening MLflow tracking architectures, automated artifact validation, lineage visualization, and containerized workflows.
-- 🗄️ **Database & Performance Optimization**: Expert in high-throughput SQLite transaction batching, data integrity reconciliation, and query optimization.
-- 🛠️ **Full-Stack Backend**: Crafting resilient, production-grade microservices and CLI tools using Java 17, Python, PHP, and SQL.
+- 🧠 **ML & Inference Systems**: Specialized in designing sub-millisecond classification engines, Softmax probability calibration, and migrating ML workloads into standalone engines.
+- ⚙️ **MLOps & Infrastructure**: Experienced in hardening MLflow experiment tracking servers, automated artifact validation, lineage visualization, and containerized workflows.
+- 🗄️ **Data & Performance Engineering**: Expert in high-throughput SQLite transaction batching, data integrity reconciliation, and query optimization.
+- 🛠️ **Software Engineering**: Crafting resilient, production-grade CLI tools and services using Python, Java 17, PHP, and SQL.
 
 ---
 
@@ -32,7 +32,7 @@ I am an **AI Systems & Backend Engineer** passionate about bridging the gap betw
 |---|---|
 | **Core Languages** | `Python` `Java 17` `PHP 8` `SQL` `Bash` `C++` |
 | **ML & AI Systems** | `MLflow` `Snorkel` `Scikit-Learn` `Pandas` `NumPy` `Graphviz` |
-| **Backend & Databases** | `SQLite (PDO/JDBC)` `MySQL` `PostgreSQL` `Spring Boot` `REST APIs` |
+| **Databases & Storage** | `SQLite (PDO/JDBC)` `MySQL` `PostgreSQL` `REST APIs` |
 | **DevOps & Tooling** | `Docker` `Apptainer` `Git` `Maven` `JUnit 5` `Pytest` `Ruff` |
 
 </div>

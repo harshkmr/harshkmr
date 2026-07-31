@@ -7,7 +7,7 @@
 
 [![GitHub Followers](https://img.shields.io/github/followers/harshkmr?style=social)](https://github.com/harshkmr)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-harshkumar101-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harshkumar101/)
-[![Email](https://img.shields.io/badge/Email-kumatharsh750%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:kumatharsh750@gmail.com)
+[![Email](https://img.shields.io/badge/Email-kumarharsh750%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:kumarharsh750@gmail.com)
 
 ---
 
